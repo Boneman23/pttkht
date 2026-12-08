@@ -1,0 +1,4 @@
+17:30|Nguyễn Minh Quản (Quản lý)|NHẬN CA|-|Mở ca tối: Khu A, Khu B, Khu C hoạt động bình thường. Món M13 (Sụn gà rang muối) tạm hết.
+21:29|Quản trị viên hệ thống|NHẬN CA|-|Nhân viên phục vụ nhận ca (Tất cả khu vực). Hiện có 2 bàn đang có khách, 1 bàn chờ dọn.
+21:31|Quản trị viên hệ thống|DỌN BÀN (NV16)|Bàn 03|Đã dọn sạch và chuyển bàn sang Trống / Sẵn sàng phục vụ.
+21:43|Quản trị viên hệ thống|NHẬN CA|-|Nhân viên phục vụ nhận ca (Tất cả khu vực). Hiện có 2 bàn đang có khách, 0 bàn chờ dọn.

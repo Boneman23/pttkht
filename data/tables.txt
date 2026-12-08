@@ -1,0 +1,12 @@
+B01|Bàn 01|Khu A - Trong nhà|4|CO_KHACH|4|Trần Thị Lan|18:35|Khách xin thêm cốc đá
+B02|Bàn 02|Khu A - Trong nhà|4|TRONG|0|||
+B03|Bàn 03|Khu A - Trong nhà|6|TRONG|0|||
+B04|Bàn 04|Khu A - Trong nhà|6|TRONG|0|||
+B05|Bàn 05|Khu B - Sân vườn|4|CO_KHACH|3|Trần Thị Lan|19:05|
+B06|Bàn 06|Khu B - Sân vườn|4|TRONG|0|||
+B07|Bàn 07|Khu B - Sân vườn|8|TRONG|0|||
+B08|Bàn 08|Khu B - Sân vườn|8|TRONG|0|||
+B09|Bàn 09|Khu C - VIP|10|TRONG|0|||
+B10|Bàn 10|Khu C - VIP|10|TRONG|0|||
+B11|Bàn 11|Khu C - VIP|12|TRONG|0|||
+B12|Bàn 12|Khu C - VIP|6|TRONG|0|||

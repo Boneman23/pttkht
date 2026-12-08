@@ -1,0 +1,13 @@
+M01|Bia hơi Hà Nội (Cốc 350ml)|BIA|QUAY|15000|true|1|true|Bia tươi ướp lạnh chuẩn vị
+M02|Bia hơi Hà Nội (Ca 1 Lít)|BIA|QUAY|42000|true|2|true|Ca giữ nhiệt kèm đá
+M03|Bia chai Trúc Bạch|BIA|QUAY|28000|true|1|false|Ướp lạnh
+M04|Nước ngọt / Trà đá (Bình)|DO_UONG|QUAY|20000|true|1|false|Coca, Pepsi, Trà đá
+M05|Nước suối Aquafina|DO_UONG|QUAY|12000|true|1|false|Chai 500ml
+M06|Lạc luộc / Lạc rang húng lìu|MON_NHAU|BEP|25000|true|3|false|Món khai vị truyền thống
+M07|Nem chua rán Hà Nội|MON_NHAU|BEP|65000|true|10|true|Đĩa 10 chiếc kèm tương ớt
+M08|Đậu phụ tẩm hành|MON_NHAU|BEP|45000|true|8|false|Giòn nóng, ăn kèm bia
+M09|Trâu xào rau muống|MON_NHAU|BEP|165000|true|15|true|Món đặc biệt bán chạy
+M10|Mực khô nướng cồn|MON_NHAU|BEP|190000|true|12|false|Kèm tương ớt
+M11|Chân giò hầm bia|MON_CHINH|BEP|220000|true|25|true|Món nấu lâu (~25 phút)
+M12|Lẩu riêu cua bắp bò|MON_CHINH|BEP|380000|true|20|true|Nồi 4 người, kèm rau bún
+M13|Sụn gà rang muối|MON_NHAU|BEP|120000|false|12|false|Tạm hết nguyên liệu hôm nay

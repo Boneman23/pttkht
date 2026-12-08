@@ -1,0 +1,7 @@
+ORD-1001|B01|M02|Bia hơi Hà Nội (Ca 1 Lít)|QUAY|42000|2|Ít bọt|DA_PHUC_VU|18:38|
+ORD-1002|B01|M06|Lạc luộc / Lạc rang húng lìu|BEP|25000|2||DA_PHUC_VU|18:38|
+ORD-1003|B01|M09|Trâu xào rau muống|BEP|165000|1|Ít cay|DA_PHUC_VU|18:45|
+ORD-1004|B05|M01|Bia hơi Hà Nội (Cốc 350ml)|QUAY|15000|6|Cốc lạnh|DANG_CHUAN_BI|19:07|
+ORD-1005|B05|M07|Nem chua rán Hà Nội|BEP|65000|1||DA_DAT|19:08|
+ORD-6A83A1|B01|M03|Bia chai Trúc Bạch|QUAY|28000|1||DA_DAT|21:31|
+ORD-8C4204|B01|M09|Trâu xào rau muống|BEP|165000|1||DA_DAT|21:31|
